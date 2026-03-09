@@ -1,0 +1,11 @@
+build/
+.vscode/
+.DS_Store
+*.o
+*.a
+*.so
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+opengl_app
